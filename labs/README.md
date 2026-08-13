@@ -1,5 +1,5 @@
 # SystemVerilog Testbench & Verification Labs (Vivado Adaptation)
-- VCS를 활용한 SystemVerilog Testbench 및 검증 방법론" 교육 과정의 실습(Lab) 코드를 담고 있습니다.
+- "VCS를 활용한 SystemVerilog Testbench 및 검증 방법론"의 실습 과정입니다.
 - 기존 VCS 기반의 실습 환경을 Xilinx Vivado 시뮬레이터 환경으로 마이그레이션하여 테스트벤치 아키텍처 및 OOP 기반 검증 방법론을 학습하고 동작을 확인했습니다.
 
 ## 🛠️ 개발 및 검증 환경 (Environment)
