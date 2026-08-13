@@ -1,0 +1,1 @@
+# [Synopsys] VCS를 활용한 SystemVerilog Testbench 및 검증 방법론 
