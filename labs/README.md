@@ -6,7 +6,7 @@
 - Simulator: Xilinx Vivado (2020.2)
 - Language: SystemVerilog 
 
-## 검증 대상 (DUT)
+## 🔌 검증 대상 (DUT)
 ![router](../image/router.png)
 
 ## 📂 실습 목차 및 코드 구조 (Lab Directory)
