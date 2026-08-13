@@ -15,6 +15,6 @@
 | **lab03** | 객체 무작위화(Randomization) | Packet 클래스 설계 |
 
 ## 💡이슈
-- [내부 파이프라인 지연(Latency)과 패딩 찌꺼기](https://github.com/EunSeongL/SystemVerilog-TestBench/blob/main/labs/lab1/solution.md)
+- [내부 파이프라인 지연(Latency)과 패딩 찌꺼기](https://github.com/EunSeongL/SystemVerilog-TestBench/blob/main/labs/lab1/issue.md)
 
 ## 💡VCS vs Vivado 차이점
