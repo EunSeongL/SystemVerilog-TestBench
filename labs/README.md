@@ -8,14 +8,13 @@
 
 ## 📂 실습 목차 및 코드 구조 (Lab Directory)
 
-| Lab | 주제 (Topic) | 주요 구현 및 검증 내용 |
+| **Lab** | **요약** | **주요 구현 및 검증 내용** |
 | :--- | :--- | :--- |
-| Lab_01 | SV 검증 기초 및 환경 구축 | 16x16 Router Interface 정의 및 Vivado 시뮬레이션 환경(xvlog/xelab) 세팅 |
-| Lab_02 | OOP 기초 및 멀티스레드 제어 | Driver/Transactor 구현, `fork...join_none`을 활용한 멀티스레드 Monitor 및 Self-Check 구축 |
-| Lab03 | 객체 무작위화(Randomization) | Packet 클래스 설계, `rand`/`randc` 및 제약 조건(Constraints) 적용 |
-
+| **lab01** | SV 검증 기초 | 16x16 Router Interface 정의 및 Vivado 시뮬레이션 환경(xvlog/xelab) 세팅 |
+| **lab02** | OOP 기초 및 멀티스레드 제어 | Driver/Transactor 구현 |
+| **lab03** | 객체 무작위화(Randomization) | Packet 클래스 설계 |
 
 ## 💡이슈
-- 내부 파이프라인 지연(Latency)과 패딩 찌꺼기
+- [내부 파이프라인 지연(Latency)과 패딩 찌꺼기](https://github.com/EunSeongL/SystemVerilog-TestBench/blob/main/labs/lab1/solution.md)
 
 ## 💡VCS vs Vivado 차이점
