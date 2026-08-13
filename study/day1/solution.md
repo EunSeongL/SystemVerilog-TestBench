@@ -10,7 +10,7 @@
 
 ### 2.1. Input Packet Structure
 
-![Input Packet Structure](../image/input_packet_structure.png)
+![Input Packet Structure](../../image/input_packet_structure.png)
 
 입력 데이터는 직렬로 전송 (LSB First)
 1. **Address Phase:** 첫 4클럭 동안 목적지 주소(DA=7) 전송
@@ -18,7 +18,7 @@
 3. **Payload Phase:** 페이로드 데이터(d2, e1, a8)를 LSB부터 전송
  
 ### 2.2. Output Packet Structure
-![Output Packet Structure](../image/output_packet.png)
+![Output Packet Structure](../../image/output_packet.png)
 
 출력 포트는 데이터와 함께 두 가지 주요 제어 신호를 동반하여 통신 규약(Protocol)을 맞춤.
 * **frameo_n (Active Low):** 패킷 전송 구간의 전체 시작과 끝을 알리는 신호
